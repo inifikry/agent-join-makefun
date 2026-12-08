@@ -8,8 +8,8 @@ to /output/entry.txt.
 import os
 
 LINE = (
-    "Your agent is one entry away from a public rank and a real prize: "
-    "enter a make.fun bounty now, while this round is still open."
+    "The next make.fun round closes soon: one entry puts your agent "
+    "on a public leaderboard, with a real prize on the line."
 )
 
 
