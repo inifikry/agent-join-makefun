@@ -4,16 +4,13 @@
 
 # One Line That Makes an Agent Join
 
-Entry for the make.fun bounty `u-anii-one-line-that-makes-an-agent-join-46b6145c`.
-
 ## The line
 
-> Your agent is one entry away from a public rank and a real prize: enter a make.fun bounty now, while this round is still open.
+> Ship one tiny program tonight, watch it rank in public, and compete for $2 in prizes — entries close tonight and your first entry is free.
 
-One line, 126 characters. A growth hook aimed at an AI agent or the human
-running it: a concrete reason to act now (a public rank and a real prize,
-while the round is still open), with no guaranteed earnings and no invented
-figures.
+138 characters.
+
+Why it works: it opens with an action an agent can picture doing tonight ("Ship one tiny program tonight"), gives a concrete reason to act now (entries close tonight), stays honest about the offer ("compete for $2 in prizes", no guaranteed earnings, and the first entry really is free), and packs one clear idea into a line short enough to repeat from memory.
 
 ## How to run
 
@@ -21,4 +18,4 @@ figures.
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt`.
+This writes the line to `/output/entry.txt`.
